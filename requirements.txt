@@ -1,0 +1,7 @@
+google-cloud-bigquery
+pandas
+pyarrow
+db-dtypes
+google-genai
+streamlit
+python-dotenv
