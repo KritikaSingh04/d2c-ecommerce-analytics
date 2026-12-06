@@ -1,5 +1,9 @@
 <img src="images/banner.svg" alt="D2C E-commerce Analytics Platform: raw orders to BigQuery, Airflow, Metabase and plain-English answers" width="100%">
 
+### Pipeline to Insights
+
+https://github.com/user-attachments/assets/d9c166be-2a92-4551-92ec-2386eb9cdb97
+
 <p align="center">
 <b>Python</b> · <b>SQL</b> · <b>BigQuery</b> · <b>Airflow</b> · <b>Metabase</b> · <b>Gemini API</b> · <b>Streamlit</b> · <b>Docker</b>
 </p>
